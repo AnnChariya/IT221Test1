@@ -13,6 +13,7 @@
     $pgcount = substr($pgcount, -6);
     echo "$pgcount";
 
+77777777777777777
     $sql = "Update counter set countnum = '$pgcount' where id = 1";
     $result = mysqli_query($link,$sql);
 ?>
